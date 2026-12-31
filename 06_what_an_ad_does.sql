@@ -1,0 +1,24 @@
+-- Exercise 06: What an ad does to sales
+-- Skill: CASE inside AVG
+--
+-- QUESTION
+-- For each product, show average units per row in weeks when it was featured in
+-- an ad (featured = 1), average units in ordinary weeks (featured = 0 AND
+-- on_deal = 0), and the ratio of the first to the second.
+--
+-- COLUMNS, in this order
+-- product_id, units_featured, units_ordinary, lift
+--
+-- WHY THIS MATTERS
+-- Ads and price cuts usually happen together. If you ignore the ad, you will
+-- credit the price cut with sales the ad brought in. Chapter 10 builds on this.
+--
+-- HINT (try without it first)
+-- AVG(CASE WHEN featured = 1 THEN units END) averages only the rows that match.
+--
+-- Run it:    python run.py exercises/sql/06_what_an_ad_does.sql
+-- Check it:  python check.py sql 6
+-- Row order does not matter. Do not round; the checker handles that.
+-- ---------------------------------------------------------------------------
+-- Write your query below this line.
+

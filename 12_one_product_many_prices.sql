@@ -1,0 +1,25 @@
+-- Exercise 12: One product, many prices
+-- Skill: HAVING, LIMIT
+--
+-- QUESTION
+-- Using clean lines only, find products with at least 1,000 lines. Show the stock
+-- code, number of lines, lowest price and highest price. Sort by highest price
+-- divided by lowest price, biggest first; where that ties, by stock code. Keep
+-- the top 10. Then look hard at the first row: is it really a product?
+--
+-- COLUMNS, in this order
+-- stock_code, line_count, min_price, max_price
+--
+-- WHY THIS MATTERS
+-- When one item sells at many prices, either someone designed that or nobody is
+-- in control. Finding which is a classic first task for a pricing intern.
+--
+-- HINT (try without it first)
+-- WHERE filters rows before grouping. HAVING filters groups after.
+--
+-- Run it:    python run.py exercises/sql/12_one_product_many_prices.sql
+-- Check it:  python check.py sql 12
+-- Row order matters here.
+-- ---------------------------------------------------------------------------
+-- Write your query below this line.
+

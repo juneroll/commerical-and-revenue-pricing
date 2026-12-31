@@ -1,0 +1,23 @@
+-- Exercise 09: Who pays the bills
+-- Skill: Window total: SUM() OVER ()
+--
+-- QUESTION
+-- For kept bookings (is_canceled = 0) with adr > 0, show revenue (adr * nights)
+-- by market segment and each segment's percent of all revenue. Largest first.
+--
+-- COLUMNS, in this order
+-- market_segment, revenue, share_pct
+--
+-- WHY THIS MATTERS
+-- Different customers accept different prices. Knowing who brings in the money
+-- tells you which prices are risky to touch.
+--
+-- HINT (try without it first)
+-- SUM(SUM(adr * nights)) OVER () gives the grand total next to every group.
+--
+-- Run it:    python run.py exercises/sql/09_who_pays_the_bills.sql
+-- Check it:  python check.py sql 9
+-- Row order matters here.
+-- ---------------------------------------------------------------------------
+-- Write your query below this line.
+

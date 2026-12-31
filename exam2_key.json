@@ -1,0 +1,74 @@
+{
+  "1": {
+    "answer": 429.0,
+    "within": 0,
+    "reread": "SQL exercise 2",
+    "why": "COUNT(*) with product_id = 10 AND price < 1.00."
+  },
+  "2": {
+    "answer": 9.0,
+    "within": 0,
+    "reread": "SQL exercise 4",
+    "why": "Florida Gold: a $2.07 plain average against $1.61 paid, a 22% gap."
+  },
+  "3": {
+    "answer": 27.895,
+    "within": 0.05,
+    "reread": "SQL exercise 5",
+    "why": "Total profit / total revenue. Averaging margin_pct gives a different, wrong number."
+  },
+  "4": {
+    "answer": 47.8049,
+    "within": 0.1,
+    "reread": "SQL exercises 5 and 9",
+    "why": "Pick five stores in a WITH block, then join three tables."
+  },
+  "5": {
+    "answer": 126.1204,
+    "within": 0.05,
+    "reread": "SQL exercises 7 and 8",
+    "why": "Revenue / nights for kept bookings arriving in July 2017."
+  },
+  "6": {
+    "answer": 36.1735,
+    "within": 0.1,
+    "reread": "SQL exercise 9",
+    "why": "Share of nights, not of bookings."
+  },
+  "7": {
+    "answer": 38.3939,
+    "within": 0.1,
+    "reread": "SQL exercise 10",
+    "why": "Filter to No Deposit and lead_time_days > 180, then average is_canceled."
+  },
+  "8": {
+    "answer": 1509496.33,
+    "within": 5,
+    "reread": "SQL exercise 11",
+    "why": "Clean lines only, November 2011."
+  },
+  "9": {
+    "answer": 21.5624,
+    "within": 0.1,
+    "reread": "SQL exercise 13",
+    "why": "£14.65 for small orders against £11.49 for 16 or more."
+  },
+  "10": {
+    "answer": 101832.7098,
+    "within": 150,
+    "reread": "SQL exercises 14 and 15",
+    "why": "Emery's discount, minus Emery's list revenue x the other two reps' combined rate."
+  },
+  "11": {
+    "answer": 1114.0,
+    "within": 1,
+    "reread": "SQL exercise 16",
+    "why": "Add PARTITION BY store_id to the LAG, or prices leak from one store to the next."
+  },
+  "12": {
+    "answer": -3.2727,
+    "within": 0.02,
+    "reread": "Python function controlled_elasticity",
+    "why": "Your function, run on product 4."
+  }
+}

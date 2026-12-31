@@ -1,0 +1,26 @@
+-- Exercise 07: Hotel scorecard
+-- Skill: Mixing filters in one query
+--
+-- QUESTION
+-- For each hotel, show the number of bookings, the percent canceled, and ADR.
+-- ADR (average daily rate) is room revenue divided by nights, counting only
+-- bookings that were not canceled and have adr > 0 and nights > 0.
+-- The adr column is a price per night.
+--
+-- COLUMNS, in this order
+-- hotel, bookings, cancel_pct, adr
+--
+-- WHY THIS MATTERS
+-- ADR is the first number any hotel revenue manager looks at. Note that the
+-- cancel rate needs every booking but ADR must leave canceled ones out.
+--
+-- HINT (try without it first)
+-- Revenue for a booking is adr * nights. Use CASE so that one query can count all
+-- bookings but only sum the kept ones.
+--
+-- Run it:    python run.py exercises/sql/07_hotel_scorecard.sql
+-- Check it:  python check.py sql 7
+-- Row order does not matter. Do not round; the checker handles that.
+-- ---------------------------------------------------------------------------
+-- Write your query below this line.
+

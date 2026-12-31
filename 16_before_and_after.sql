@@ -1,0 +1,26 @@
+-- Exercise 16: Before and after a price cut
+-- Skill: LAG()
+--
+-- QUESTION
+-- For Minute Maid 64oz (product 5) in store 5, find the five biggest percent price
+-- cuts from one week to the very next week. Skip pairs with a missing week in
+-- between. Show the week of the cut, both prices, and units before and after.
+-- Biggest cut first; where cuts tie, earliest week first.
+--
+-- COLUMNS, in this order
+-- week, prev_price, price, prev_units, units
+--
+-- WHY THIS MATTERS
+-- Price changes are natural experiments. Lining up before and after is the first
+-- step to measuring how shoppers respond.
+--
+-- HINT (try without it first)
+-- LAG(price) OVER (ORDER BY week) reads the previous row. Also LAG(week), then
+-- keep rows where week - prev_week = 1.
+--
+-- Run it:    python run.py exercises/sql/16_before_and_after.sql
+-- Check it:  python check.py sql 16
+-- Row order matters here.
+-- ---------------------------------------------------------------------------
+-- Write your query below this line.
+

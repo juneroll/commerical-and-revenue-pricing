@@ -1,0 +1,38 @@
+{
+  "s1": {
+    "answer": 363408.64,
+    "within": 1,
+    "reread": "Excel task 3",
+    "why": "Sum of units x price."
+  },
+  "s2": {
+    "answer": 2.6163,
+    "within": 0.005,
+    "reread": "Excel task 3",
+    "why": "Revenue / units."
+  },
+  "s3": {
+    "answer": 29.2299,
+    "within": 0.05,
+    "reread": "Excel task 4",
+    "why": "Total gross profit / total revenue."
+  },
+  "s4": {
+    "answer": 3.719,
+    "within": 0.02,
+    "reread": "SQL exercise 6",
+    "why": "Average units when featured / average units when not."
+  },
+  "s5": {
+    "answer": 37.6573,
+    "within": 0.1,
+    "reread": "SQL exercise 6",
+    "why": "Ordinary weeks have on_deal = 0 and featured = 0."
+  },
+  "s6": {
+    "answer": 12.538,
+    "within": 0.1,
+    "reread": "Chapter 2",
+    "why": "Margin in ordinary weeks is 34.9%. 5 / (34.9 + 5)."
+  }
+}

@@ -1,0 +1,8 @@
+# Data is downloaded, never committed. See data/README.md for why.
+data/raw/
+data/*.db
+excel_pack/
+__pycache__/
+*.pyc
+.venv/
+.DS_Store

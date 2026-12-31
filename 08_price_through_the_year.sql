@@ -1,0 +1,25 @@
+-- Exercise 08: Price through the year
+-- Skill: Dates
+--
+-- QUESTION
+-- For stays arriving in 2016, show ADR by arrival month for each hotel, side by
+-- side. Use the same ADR rules as exercise 7. Show the month as two digits (01 to
+-- 12), January first.
+--
+-- COLUMNS, in this order
+-- month, city_adr, resort_adr
+--
+-- WHY THIS MATTERS
+-- Hotels cannot store an empty room for later, so they move price with demand.
+-- The two columns will show you two very different businesses.
+--
+-- HINT (try without it first)
+-- strftime('%m', arrival_date) gives the month. Filter dates with
+-- arrival_date BETWEEN '2016-01-01' AND '2016-12-31'.
+--
+-- Run it:    python run.py exercises/sql/08_price_through_the_year.sql
+-- Check it:  python check.py sql 8
+-- Row order matters here.
+-- ---------------------------------------------------------------------------
+-- Write your query below this line.
+

@@ -1,0 +1,26 @@
+-- Exercise 05: Profit by tier
+-- Skill: JOIN
+--
+-- QUESTION
+-- For each tier (premium, national, store brand), show revenue, gross profit in
+-- dollars, and gross margin as a percent of revenue.
+-- Gross profit on a row is price * units * margin_pct / 100.
+--
+-- COLUMNS, in this order
+-- tier, revenue, gross_profit, gross_margin_pct
+--
+-- WHY THIS MATTERS
+-- Revenue and profit often point in different directions. Pricing people are paid
+-- to notice.
+--
+-- HINT (try without it first)
+-- Tier lives in juice_products, so JOIN it to juice_sales on product_id.
+-- Margin percent for a group is total profit / total revenue. Never average the
+-- percentages themselves.
+--
+-- Run it:    python run.py exercises/sql/05_profit_by_tier.sql
+-- Check it:  python check.py sql 5
+-- Row order does not matter. Do not round; the checker handles that.
+-- ---------------------------------------------------------------------------
+-- Write your query below this line.
+

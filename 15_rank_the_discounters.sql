@@ -1,0 +1,24 @@
+-- Exercise 15: Rank the discounters
+-- Skill: RANK() OVER (PARTITION BY ...)
+--
+-- QUESTION
+-- For each sales rep, work out invoice discount as a percent of list revenue.
+-- Then rank reps inside their own region, with the biggest discounter as 1.
+-- Sort by region, then rank.
+--
+-- COLUMNS, in this order
+-- region, sales_rep, discount_pct, rank_in_region
+--
+-- WHY THIS MATTERS
+-- Comparing a rep with others in the same region is fairer than comparing with
+-- the whole country. Fair comparisons are what get a finding taken seriously.
+--
+-- HINT (try without it first)
+-- First group to one row per rep inside a WITH block. Then rank those rows.
+--
+-- Run it:    python run.py exercises/sql/15_rank_the_discounters.sql
+-- Check it:  python check.py sql 15
+-- Row order matters here.
+-- ---------------------------------------------------------------------------
+-- Write your query below this line.
+

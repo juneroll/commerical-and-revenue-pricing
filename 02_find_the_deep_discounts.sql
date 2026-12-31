@@ -1,0 +1,23 @@
+-- Exercise 02: Find the deep discounts
+-- Skill: WHERE
+--
+-- QUESTION
+-- In store 5, find every week when Minute Maid 64oz (product_id 5) sold for less
+-- than $1.70. Cheapest week first. Where prices tie, earliest week first.
+--
+-- COLUMNS, in this order
+-- week, price, units
+--
+-- WHY THIS MATTERS
+-- Before you judge a discount you have to find it. Filtering is how you go from
+-- 106,000 rows to the handful that matter.
+--
+-- HINT (try without it first)
+-- WHERE takes several conditions joined with AND.
+--
+-- Run it:    python run.py exercises/sql/02_find_the_deep_discounts.sql
+-- Check it:  python check.py sql 2
+-- Row order matters here.
+-- ---------------------------------------------------------------------------
+-- Write your query below this line.
+

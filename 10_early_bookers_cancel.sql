@@ -1,0 +1,25 @@
+-- Exercise 10: Early bookers cancel more
+-- Skill: CASE to make groups
+--
+-- QUESTION
+-- Sort bookings into five lead-time groups: '0-7', '8-30', '31-90', '91-180' and
+-- '181+' days. For each, show how many bookings there are and the percent
+-- canceled.
+--
+-- COLUMNS, in this order
+-- lead_time_group, bookings, cancel_pct
+--
+-- WHY THIS MATTERS
+-- A booking made six months out is not worth the same as one made yesterday.
+-- Cancellation risk is why hotels sell cheaper rates that cannot be refunded.
+--
+-- HINT (try without it first)
+-- CASE WHEN lead_time_days <= 7 THEN '0-7' WHEN lead_time_days <= 30 THEN ...
+-- CASE stops at the first match, so you only need the upper limits.
+--
+-- Run it:    python run.py exercises/sql/10_early_bookers_cancel.sql
+-- Check it:  python check.py sql 10
+-- Row order does not matter. Do not round; the checker handles that.
+-- ---------------------------------------------------------------------------
+-- Write your query below this line.
+

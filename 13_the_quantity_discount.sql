@@ -1,0 +1,25 @@
+-- Exercise 13: The quantity discount
+-- Skill: Rebuilding a price list from receipts
+--
+-- QUESTION
+-- Take product 85123A (a hanging heart candle holder), clean lines only. Group by
+-- quantity bought: '1-5', '6-11', '12-31', '32-63', '64+'. Show the number of
+-- lines, units sold and average price paid (revenue / units).
+--
+-- COLUMNS, in this order
+-- quantity_group, line_count, units, paid_avg_price
+--
+-- WHY THIS MATTERS
+-- The shop never published its volume discount, but it left fingerprints in
+-- 541,909 receipts. This is how analysts work out a price structure nobody wrote
+-- down.
+--
+-- HINT (try without it first)
+-- Same CASE idea as exercise 10, using quantity.
+--
+-- Run it:    python run.py exercises/sql/13_the_quantity_discount.sql
+-- Check it:  python check.py sql 13
+-- Row order does not matter. Do not round; the checker handles that.
+-- ---------------------------------------------------------------------------
+-- Write your query below this line.
+

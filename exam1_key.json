@@ -1,0 +1,146 @@
+{
+  "1": {
+    "answer": 40.0,
+    "within": 0.1,
+    "reread": "Chapter 2",
+    "why": "(25 - 15) / 25."
+  },
+  "2": {
+    "answer": 66.6667,
+    "within": 0.4,
+    "reread": "Chapter 2",
+    "why": "Markup is measured on cost: 10 / 15."
+  },
+  "3": {
+    "answer": 20.0,
+    "within": 0.1,
+    "reread": "Chapter 2",
+    "why": "5 / (30 - 5) = 20%."
+  },
+  "4": {
+    "answer": 16.6667,
+    "within": 0.4,
+    "reread": "Chapter 2",
+    "why": "10 / (50 + 10) = 16.7%."
+  },
+  "5": {
+    "answer": 10.0,
+    "within": 0.1,
+    "reread": "Chapter 2",
+    "why": "1% of $100M is $1M, all of it profit, on a base of $10M."
+  },
+  "6": {
+    "answer": "B",
+    "within": 0,
+    "reread": "Chapter 2",
+    "why": "Rent is paid either way. Only costs that change with the order matter to this decision."
+  },
+  "7": {
+    "answer": -1.2222,
+    "within": 0.02,
+    "reread": "Chapter 3",
+    "why": "Quantity: -100 / 450. Price: 2 / 11. Divide the two."
+  },
+  "8": {
+    "answer": "A",
+    "within": 0,
+    "reread": "Chapter 3",
+    "why": "Between 0 and -1, a price rise loses fewer sales than it gains in price."
+  },
+  "9": {
+    "answer": "B",
+    "within": 0,
+    "reread": "Chapter 3",
+    "why": "Close substitutes sit on the same shelf, so shoppers switch easily."
+  },
+  "10": {
+    "answer": 10.0,
+    "within": 0.05,
+    "reread": "Chapter 3",
+    "why": "8 x (-5) / (1 - 5) = 10."
+  },
+  "11": {
+    "answer": 750.0,
+    "within": 0.5,
+    "reread": "Chapter 3",
+    "why": "500 + 300 - 50."
+  },
+  "12": {
+    "answer": "B",
+    "within": 0,
+    "reread": "Chapter 3",
+    "why": "Different prices for different places is segmentation by location."
+  },
+  "13": {
+    "answer": 161.0,
+    "within": 0.05,
+    "reread": "Chapter 4",
+    "why": "200 x 0.90 x 0.95 = 171, minus $10."
+  },
+  "14": {
+    "answer": "B",
+    "within": 0,
+    "reread": "Chapter 4",
+    "why": "The top option anchors the middle one and catches the few who will pay more."
+  },
+  "15": {
+    "answer": "C",
+    "within": 0,
+    "reread": "Chapter 4",
+    "why": "Rep A sells orders ten times larger, which earn a volume discount. Compare like with like."
+  },
+  "16": {
+    "answer": "B",
+    "within": 0,
+    "reread": "Chapter 4",
+    "why": "Shoppers filled the cupboard. Some of the lift was borrowed from later weeks."
+  },
+  "17": {
+    "answer": 90.0,
+    "within": 0.05,
+    "reread": "Chapter 5",
+    "why": "75% occupancy x $120."
+  },
+  "18": {
+    "answer": "A",
+    "within": 0,
+    "reread": "Chapter 5",
+    "why": "150 x $90 = $13,500. 190 x $70 = $13,300. Fuller is not always better."
+  },
+  "19": {
+    "answer": 40.0,
+    "within": 0.1,
+    "reread": "Chapter 5",
+    "why": "100 / 250."
+  },
+  "20": {
+    "answer": 66.6,
+    "within": 0.6,
+    "reread": "Chapter 5",
+    "why": "40 x 0.39 + 60 x 0.85."
+  },
+  "21": {
+    "answer": "B",
+    "within": 0,
+    "reread": "Chapter 6",
+    "why": "Do not discuss it. Tell your manager or legal team straight away."
+  },
+  "22": {
+    "answer": "B",
+    "within": 0,
+    "reread": "Chapter 6",
+    "why": "The FTC says a company may match rivals if the decision is its own, with no agreement."
+  },
+  "23": {
+    "answer": "B",
+    "within": 0,
+    "reread": "Chapter 3, 'Why measuring this is hard'",
+    "why": "The ad and the low price arrived together, so you cannot credit either one alone."
+  },
+  "24": {
+    "answer": "B",
+    "within": 0,
+    "reread": "Chapter 3, 'Why measuring this is hard'",
+    "why": "When every estimate gives the same decision, more precision is not worth waiting for."
+  }
+}

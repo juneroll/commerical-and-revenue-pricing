@@ -1,0 +1,24 @@
+-- Exercise 03: Total the till
+-- Skill: GROUP BY, SUM
+--
+-- QUESTION
+-- For each product, add up units sold and revenue across all stores and weeks.
+-- Revenue is price times units.
+--
+-- COLUMNS, in this order
+-- product_id, total_units, revenue
+--
+-- WHY THIS MATTERS
+-- Revenue tells you which prices are worth your time. A 2% improvement on a big
+-- seller beats 20% on a product nobody buys.
+--
+-- HINT (try without it first)
+-- GROUP BY product_id gives one row per product. SUM(price * units) does the
+-- multiplication on every row before adding up.
+--
+-- Run it:    python run.py exercises/sql/03_total_the_till.sql
+-- Check it:  python check.py sql 3
+-- Row order does not matter. Do not round; the checker handles that.
+-- ---------------------------------------------------------------------------
+-- Write your query below this line.
+

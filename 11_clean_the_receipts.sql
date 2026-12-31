@@ -1,0 +1,25 @@
+-- Exercise 11: Clean the receipts
+-- Skill: Data checking
+--
+-- QUESTION
+-- Audit shop_lines in a single row: total lines, lines on canceled invoices
+-- (invoice_no starts with 'C'), lines with quantity of 0 or less, lines with
+-- unit_price of 0 or less, and clean lines (quantity > 0 AND unit_price > 0).
+--
+-- COLUMNS, in this order
+-- total_lines, canceled_lines, bad_quantity, bad_price, clean_lines
+--
+-- WHY THIS MATTERS
+-- Real sales data has returns, free samples and typing errors in it. If you skip
+-- this step, every number after it is wrong and nobody will tell you.
+--
+-- HINT (try without it first)
+-- SUM(CASE WHEN ... THEN 1 ELSE 0 END) counts rows that match.
+-- invoice_no LIKE 'C%' means starts with C.
+--
+-- Run it:    python run.py exercises/sql/11_clean_the_receipts.sql
+-- Check it:  python check.py sql 11
+-- Row order does not matter. Do not round; the checker handles that.
+-- ---------------------------------------------------------------------------
+-- Write your query below this line.
+

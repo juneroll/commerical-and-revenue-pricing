@@ -1,0 +1,10 @@
+{
+  "name": "Pricing bootcamp",
+  "image": "mcr.microsoft.com/devcontainers/python:3.12",
+  "postCreateCommand": "pip install -r requirements.txt && python scripts/build_database.py && python scripts/make_excel_pack.py",
+  "customizations": {
+    "vscode": {
+      "extensions": ["ms-python.python", "qwtel.sqlite-viewer", "mechatroner.rainbow-csv"]
+    }
+  }
+}

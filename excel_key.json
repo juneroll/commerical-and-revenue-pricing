@@ -1,0 +1,74 @@
+{
+  "1a": {
+    "answer": 35.0,
+    "within": 0.1,
+    "reread": "Excel task 1",
+    "why": "(4.00 - 2.60) / 4.00."
+  },
+  "1b": {
+    "answer": 6000.0,
+    "within": 1,
+    "reread": "Excel task 1",
+    "why": "10,000 units x $1.40, minus $8,000 fixed cost."
+  },
+  "1c": {
+    "answer": 40.0,
+    "within": 0.1,
+    "reread": "Excel task 1",
+    "why": "Unit margin falls from $1.40 to $1.00, so you need 14,000 units to earn the same."
+  },
+  "1d": {
+    "answer": 4000.0,
+    "within": 1,
+    "reread": "Excel task 1",
+    "why": "Volume rises 20% to 12,000. 12,000 x $1.00 - $8,000."
+  },
+  "2a": {
+    "answer": 6800.0,
+    "within": 1,
+    "reread": "Excel task 2",
+    "why": "9,250 units x $1.60 - $8,000."
+  },
+  "2b": {
+    "answer": 4600.0,
+    "within": 1,
+    "reread": "Excel task 2",
+    "why": "7,000 units x $1.80 - $8,000."
+  },
+  "2c": {
+    "answer": 6.0,
+    "within": 0,
+    "reread": "Excel task 2",
+    "why": "Both price rises win at elasticities of -1, -1.5 and -2. Nothing else beats $6,000."
+  },
+  "3a": {
+    "answer": 378826.89,
+    "within": 1,
+    "reread": "Excel task 3",
+    "why": "Sum of units x price over all 1,276 rows."
+  },
+  "3b": {
+    "answer": 2.0501,
+    "within": 0.005,
+    "reread": "Excel task 3",
+    "why": "Revenue / units for product 5, not the average of the price column."
+  },
+  "4a": {
+    "answer": 4.2584,
+    "within": 0.02,
+    "reread": "Excel task 4",
+    "why": "Premium revenue / premium ounces, in cents."
+  },
+  "4b": {
+    "answer": 2.4501,
+    "within": 0.02,
+    "reread": "Excel task 4",
+    "why": "Store brand revenue / store brand ounces, in cents."
+  },
+  "4c": {
+    "answer": 25.639,
+    "within": 0.05,
+    "reread": "Excel task 4",
+    "why": "Total premium gross profit / total premium revenue."
+  }
+}

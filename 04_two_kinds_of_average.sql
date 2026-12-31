@@ -1,0 +1,24 @@
+-- Exercise 04: Two kinds of average price
+-- Skill: AVG versus a weighted average
+--
+-- QUESTION
+-- For each product, show the plain average price, and the average price shoppers
+-- actually paid (revenue divided by units).
+--
+-- COLUMNS, in this order
+-- product_id, simple_avg_price, paid_avg_price
+--
+-- WHY THIS MATTERS
+-- This is the most common mistake in junior pricing work. A plain average counts
+-- a week with 10 sales the same as a week with 10,000. Shoppers stock up when the
+-- price drops, so the price they really pay is lower than the average on the tag.
+--
+-- HINT (try without it first)
+-- The first is AVG(price). The second is SUM(price * units) / SUM(units).
+--
+-- Run it:    python run.py exercises/sql/04_two_kinds_of_average.sql
+-- Check it:  python check.py sql 4
+-- Row order does not matter. Do not round; the checker handles that.
+-- ---------------------------------------------------------------------------
+-- Write your query below this line.
+

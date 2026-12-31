@@ -1,0 +1,26 @@
+-- Exercise 14: Follow the money down
+-- Skill: Price waterfall
+--
+-- QUESTION
+-- Using b2b_invoices, for each product line show: list revenue (list_price *
+-- quantity), invoice price as a percent of list (after invoice_discount), and
+-- pocket price as a percent of list (after all four deductions).
+--
+-- COLUMNS, in this order
+-- product_line, list_revenue, invoice_pct, pocket_pct
+--
+-- WHY THIS MATTERS
+-- The price on the invoice is not the money the company keeps. Rebates, payment
+-- terms and free freight hide in other systems. Finding them is often the fastest
+-- profit a pricing team can deliver. (This table is invented practice data.)
+--
+-- HINT (try without it first)
+-- The deductions are already in dollars: invoice_discount, volume_rebate,
+-- early_payment_discount, freight_absorbed. Total first, then divide.
+--
+-- Run it:    python run.py exercises/sql/14_follow_the_money_down.sql
+-- Check it:  python check.py sql 14
+-- Row order does not matter. Do not round; the checker handles that.
+-- ---------------------------------------------------------------------------
+-- Write your query below this line.
+

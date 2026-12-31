@@ -1,0 +1,24 @@
+-- Exercise 01: Read the shelf
+-- Skill: SELECT, ORDER BY
+--
+-- QUESTION
+-- List every juice product. Put the largest pack first. Where sizes tie, sort by
+-- product name from A to Z.
+--
+-- COLUMNS, in this order
+-- product_name, size_oz, tier
+--
+-- WHY THIS MATTERS
+-- Every pricing job starts with a product list. You cannot compare two prices
+-- until you know what is in each pack.
+--
+-- HINT (try without it first)
+-- SELECT the columns you want FROM juice_products, then ORDER BY two things.
+-- DESC means largest first.
+--
+-- Run it:    python run.py exercises/sql/01_read_the_shelf.sql
+-- Check it:  python check.py sql 1
+-- Row order matters here.
+-- ---------------------------------------------------------------------------
+-- Write your query below this line.
+
